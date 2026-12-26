@@ -9,7 +9,7 @@ into readable values.
 - Coolant temperature (CAN ID 18FEEE00): degrees C
 
 ## How to run
-python3 parse_log.py
+python3 parse_log.py sample.log
 
 ## Example output
 0.00 s  Engine speed (rpm)     1450.0
