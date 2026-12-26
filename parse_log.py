@@ -1,5 +1,6 @@
+import sys
 signals = []
-with open("sample.log") as f:
+with open(sys.argv[1]) as f:
     for line in f:
         line = line.strip()
         if not line.startswith("("):
